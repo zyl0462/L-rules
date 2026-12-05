@@ -1,5 +1,5 @@
-#2026/12/05 13:48:40(UTC/GMT+08:00)
-reject rules(230891+204): 231095
-proxy rules(10047+3): 10050
+#2026/12/06 03:48:30(UTC/GMT+08:00)
+reject rules(231095+221): 231316
+proxy rules(10050+0): 10050
 direct rules(3591+0): 3591
-total rules(244529+207): 244736
+total rules(244736+221): 244957
